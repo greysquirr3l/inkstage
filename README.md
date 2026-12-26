@@ -7,6 +7,15 @@ Scenes are flat drawings standing at different depths in a 3D box, like a paper 
 camera glides between them, actors walk and flip through drawn frames, and ink runs the show.
 The included story is a D&D character creator told by a stranger, a guard and a frog.
 
+![A hooded stranger in a tavern tells the hero: "There is a paper bag on your head. It is smiling at me."](docs/screenshots/tavern.jpg)
+
+| | |
+| --- | --- |
+| ![A guard in a prison cell asks for the charge, with five answers to choose from](docs/screenshots/cell.jpg) | ![A frog in an acorn hat sits on a log in a moonlit wood, talking to the hero](docs/screenshots/woods.jpg) |
+| Your answers decide what kind of hero you are. | The frog is not going to ask about the bag. |
+| ![The review page, with species, class, background, ability scores and skills](docs/screenshots/review.jpg) | ![The finished hero's card, saying the sheet was saved as a PDF](docs/screenshots/card.jpg) |
+| Change anything the story got wrong. | Leave with a filled-in character sheet. |
+
 ## Run it
 
 ```sh
