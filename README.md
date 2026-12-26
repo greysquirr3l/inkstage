@@ -189,3 +189,7 @@ Native Android and iOS builds are not set up. Bevy's `examples/mobile` shows wha
 
 Lettering is Bangers and Comic Neue, both under the SIL Open Font License. The licences are in
 `assets/fonts/`.
+
+## License
+
+[MIT](LICENSE), except for the fonts, which keep their own licences.
