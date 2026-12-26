@@ -1,0 +1,10 @@
+name = "The Stranger"
+height = 2.35
+faces = "left"
+
+[poses]
+idle = { frames = ["idle_1.png", "idle_2.png", "idle_1.png", "idle_2.png", "idle_1.png", "blink.png"], fps = 1.6 }
+talk = { frames = ["talk_1.png", "talk_2.png"], fps = 7.0 }
+amused = { frames = ["amused_1.png", "amused_2.png"], fps = 2.0 }
+stern = { frames = ["stern.png"] }
+toast = { frames = ["toast_1.png", "toast_2.png", "toast_3.png", "toast_3.png", "toast_2.png", "toast_1.png"], fps = 4.0 }

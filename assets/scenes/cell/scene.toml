@@ -1,0 +1,77 @@
+backdrop = "#0b0e18"
+cast = ["guard", "hero"]
+
+[marks]
+door = [6.2, 0.0, 0.4]
+centre = [1.5, 0.0, 0.0]
+bench = [-2.1, 0.0, 0.3]
+out = [7.5, 0.0, 0.8]
+
+[shots]
+wide = { eye = [0.0, 2.3, 8.6], target = [0.0, 1.35, 0.0] }
+close = { eye = [0.1, 1.7, 6.0], target = [0.2, 0.95, 0.0] }
+bars = { eye = [-3.4, 1.5, 7.6], target = [-0.4, 1.2, 0.0] }
+
+[[layers]]
+image = "back.png"
+position = [0.0, 0.0, -3.0]
+height = 6.0
+
+[[layers]]
+image = "floor.png"
+position = [0.0, 0.0, 6.2]
+height = 10.0
+rotation = [-90.0, 0.0, 0.0]
+
+# The same boards overhead. Tall phone screens can see this high.
+[[layers]]
+image = "floor.png"
+position = [0.0, 6.0, -3.0]
+height = 10.0
+rotation = [90.0, 0.0, 0.0]
+
+[[layers]]
+image = "side.png"
+position = [-6.6, 0.0, 0.5]
+height = 6.0
+rotation = [0.0, 90.0, 0.0]
+
+[[layers]]
+image = "side.png"
+position = [6.9, 0.0, 0.5]
+height = 6.0
+rotation = [0.0, -90.0, 0.0]
+
+[[layers]]
+image = "moonbeam.png"
+position = [0.6, 0.0, -1.4]
+height = 4.4
+blend = "soft"
+motion = { kind = "flicker", amount = 0.15, speed = 0.8 }
+
+[[layers]]
+image = "chain.png"
+position = [4.5, 2.6, -1.8]
+height = 2.6
+motion = { kind = "swing", amount = 2.0, speed = 0.8 }
+
+[[layers]]
+image = "chain.png"
+position = [5.3, 3.1, -2.2]
+height = 2.6
+motion = { kind = "swing", amount = 1.6, speed = 1.0 }
+
+[[layers]]
+image = "straw.png"
+position = [-3.9, 0.0, -0.6]
+height = 0.7
+
+[[layers]]
+image = "bars.png"
+position = [-3.0, 0.0, 3.2]
+height = 5.0
+
+[[layers]]
+image = "bars.png"
+position = [3.4, 0.0, 3.2]
+height = 5.0

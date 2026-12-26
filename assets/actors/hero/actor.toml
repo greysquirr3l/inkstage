@@ -1,0 +1,10 @@
+name = "You"
+height = 2.45
+
+[poses]
+idle = { frames = ["idle_1.png", "idle_2.png", "idle_1.png", "idle_2.png", "blink.png", "idle_2.png"], fps = 2.0 }
+walk = { frames = ["walk_1.png", "walk_2.png", "walk_3.png", "walk_4.png"], fps = 8.0 }
+talk = { frames = ["talk_1.png", "talk_2.png"], fps = 6.0 }
+drink = { frames = ["drink_1.png", "drink_2.png", "drink_3.png", "drink_3.png", "drink_2.png", "drink_1.png"], fps = 4.0 }
+guard = { frames = ["guard.png"] }
+swing = { frames = ["guard.png", "swing_1.png", "swing_1.png", "swing_2.png", "swing_3.png", "swing_3.png", "swing_3.png", "guard.png"], fps = 10.0 }

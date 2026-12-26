@@ -1,0 +1,24 @@
+[package]
+name = "inkstage"
+description = "A motion-comic player for ink stories, built on Bevy"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[features]
+# Live reload: edit art, scenes or ink while the app is running.
+dev = ["bevy/file_watcher"]
+
+[dependencies]
+bevy.workspace = true
+inkstage-sheet.workspace = true
+inkstage-story.workspace = true
+thiserror.workspace = true
+
+[lints]
+workspace = true

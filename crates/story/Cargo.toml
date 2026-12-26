@@ -1,0 +1,21 @@
+[package]
+name = "inkstage-story"
+description = "Engine-free ink narration, stage directions and scene formats for inkstage"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+bladeink.workspace = true
+bladeink-compiler.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+toml.workspace = true
+
+[lints]
+workspace = true

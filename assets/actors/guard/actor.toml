@@ -1,0 +1,9 @@
+name = "Sergeant Brill"
+height = 2.2
+faces = "left"
+
+[poses]
+idle = { frames = ["idle_1.png", "idle_2.png"], fps = 1.5 }
+talk = { frames = ["talk_1.png", "talk_2.png"], fps = 7.0 }
+shout = { frames = ["shout_1.png", "shout_2.png"], fps = 9.0 }
+smug = { frames = ["smug.png"] }

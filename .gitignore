@@ -1,0 +1,72 @@
+# --- This project ---
+/characters/
+# Publishers' sheets are theirs to hand out, so each person downloads their own.
+/assets/sheet/*.pdf
+
+# --- Rust ---
+# Cargo.lock is committed on purpose: this is an app, so everyone builds the same versions.
+target/
+# Web builds made by trunk
+/dist/
+/crates/app/dist/
+# rustfmt backups, Windows debug symbols, cargo-mutants and profiler output
+**/*.rs.bk
+*.pdb
+**/mutants.out*/
+*.profraw
+*.profdata
+perf.data*
+flamegraph.svg
+
+# --- Ink ---
+# Exports from Inky and inklecate. The game reads the .ink files directly.
+*.ink.json
+/assets/story/*.json
+/assets/story/*.js
+/assets/story/*.html
+
+# --- Python (art/painted/build.py) ---
+__pycache__/
+*.py[cod]
+.venv/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Editors ---
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/
+*.iml
+*.sw[op]
+
+# --- Linux ---
+*~
+.directory
+.Trash-*
+.nfs*
+.fuse_hidden*
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+__MACOSX/
+
+# --- Windows ---
+[Tt]humbs.db
+[Tt]humbs.db:encryptable
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump

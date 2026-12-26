@@ -1,0 +1,6 @@
+[alias]
+l = "clippy --workspace --all-targets --all-features -- -D warnings"
+
+[env]
+# Both `cargo run` and the live-reload watcher use the workspace's ./assets folder.
+BEVY_ASSET_ROOT = { value = ".", relative = true }

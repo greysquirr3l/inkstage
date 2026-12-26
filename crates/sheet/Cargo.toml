@@ -1,0 +1,21 @@
+[package]
+name = "inkstage-sheet"
+description = "Works out a level 1 D&D 5e character and fills in the official PDF sheet"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+lopdf.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+inkstage-story.workspace = true
+
+[lints]
+workspace = true

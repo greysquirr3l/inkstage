@@ -1,0 +1,79 @@
+# Metres. x: right, y: up, z: towards the audience. Later layers do not need to be in front.
+backdrop = "#1a0f14"
+cast = ["stranger", "hero"]
+
+[marks]
+door = [-7.0, 0.0, 1.2]
+seat = [0.9, 0.0, 0.0]
+table = [-2.1, 0.0, 1.2]
+hearth = [4.2, 0.0, 0.6]
+
+[shots]
+wide = { eye = [0.0, 2.2, 8.6], target = [0.0, 1.45, 0.0] }
+close = { eye = [0.2, 1.75, 5.9], target = [0.3, 1.15, 0.0] }
+hero = { eye = [-1.2, 1.7, 6.0], target = [-1.4, 0.95, 0.0] }
+
+[[layers]]
+image = "back.png"
+position = [0.0, 0.0, -3.5]
+height = 6.0
+
+[[layers]]
+image = "floor.png"
+position = [0.0, 0.0, 6.2]
+height = 10.0
+rotation = [-90.0, 0.0, 0.0]
+
+# The same boards overhead. Tall phone screens can see this high.
+[[layers]]
+image = "floor.png"
+position = [0.0, 6.0, -3.5]
+height = 10.0
+rotation = [90.0, 0.0, 0.0]
+
+[[layers]]
+image = "side.png"
+position = [-6.8, 0.0, 0.5]
+height = 6.0
+rotation = [0.0, 90.0, 0.0]
+
+[[layers]]
+image = "side.png"
+position = [6.8, 0.0, 0.5]
+height = 6.0
+rotation = [0.0, -90.0, 0.0]
+
+[[layers]]
+image = "fire.png"
+position = [4.33, 0.0, -3.3]
+height = 1.7
+motion = { kind = "sway", amount = 3.0, speed = 5.0 }
+
+[[layers]]
+image = "glow.png"
+position = [4.33, -1.6, -3.0]
+height = 5.5
+blend = "glow"
+motion = { kind = "flicker", amount = 0.5, speed = 7.0 }
+
+[[layers]]
+image = "patrons.png"
+position = [-3.3, 0.0, -2.2]
+height = 1.75
+
+[[layers]]
+image = "lantern.png"
+position = [-1.2, 2.75, -0.8]
+height = 1.7
+motion = { kind = "swing", amount = 1.5, speed = 0.9 }
+
+[[layers]]
+image = "table.png"
+position = [0.9, 0.0, 0.7]
+height = 1.35
+
+# Real 3D models can stand among the drawings.
+[[models]]
+file = "barrel.glb"
+position = [-5.2, 0.0, -0.6]
+scale = 1.15

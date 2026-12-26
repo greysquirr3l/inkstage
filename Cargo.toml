@@ -1,0 +1,63 @@
+[workspace]
+resolver = "3"
+members = ["crates/story", "crates/sheet", "crates/app"]
+default-members = ["crates/app"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/greysquirr3l/inkstage"
+readme = "README.md"
+keywords = ["ink", "bevy", "narrative", "dialogue", "comic"]
+categories = ["games"]
+
+[workspace.dependencies]
+inkstage-sheet = { path = "crates/sheet", version = "0.1.0" }
+inkstage-story = { path = "crates/story", version = "0.1.0" }
+bladeink = "2.1"
+bladeink-compiler = "2.1"
+lopdf = { version = "0.48", default-features = false }
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+toml = "1.2"
+
+[workspace.dependencies.bevy]
+version = "0.20.1"
+default-features = false
+features = ["3d", "ui"]
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+nursery = { level = "warn", priority = -1 }
+cargo = { level = "warn", priority = -1 }
+perf = { level = "warn", priority = -1 }
+suspicious = { level = "deny", priority = -1 }
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+struct_excessive_bools = "allow"
+multiple_crate_versions = "allow"
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+indexing_slicing = "deny"
+cast_ptr_alignment = "deny"
+
+# Our code stays quick to compile; Bevy itself is optimised even in dev builds.
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "debuginfo"

@@ -1,0 +1,9 @@
+name = "The Frog"
+height = 1.5
+faces = "left"
+
+[poses]
+idle = { frames = ["idle_1.png", "idle_2.png", "idle_1.png", "idle_2.png", "blink.png", "idle_2.png"], fps = 2.5 }
+talk = { frames = ["talk_1.png", "talk_2.png"], fps = 6.0 }
+croak = { frames = ["croak_1.png", "croak_2.png", "croak_2.png", "croak_1.png"], fps = 5.0 }
+unimpressed = { frames = ["unimpressed.png"] }

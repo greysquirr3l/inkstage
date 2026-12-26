@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 452" width="420" height="452" stroke-linejoin="round" stroke-linecap="round"><defs></defs>
+<g transform="translate(0 12)">
+<path d="M70 360Q20 300 80 250Q140 230 150 330Q140 372 70 360Z" fill="#5aa53c" stroke="#15101a" stroke-width="8" />
+<path d="M350 360Q400 300 340 250Q280 230 270 330Q280 372 350 360Z" fill="#5aa53c" stroke="#15101a" stroke-width="8" />
+<path d="M210 140Q90 160 96 280Q104 372 210 374Q316 372 324 280Q330 160 210 140Z" fill="#6fbf4a" stroke="#15101a" stroke-width="8" />
+<path d="M210 250.0Q140 262 146 316Q160 362.0 210 364.0Q260 362.0 274 316Q280 262 210 250.0Z" fill="#e6efb0" stroke="#15101a" stroke-width="6" />
+<path d="M92 190Q80 110 140 96Q170 60 210 104Q250 60 280 96Q340 110 328 190Q320 252 210 256Q100 252 92 190Z" fill="#6fbf4a" stroke="#15101a" stroke-width="8" />
+<circle cx="142" cy="118" r="36" fill="#6fbf4a" stroke="#15101a" stroke-width="8"/>
+<path d="M118 120q24 14 48 0" fill="none" stroke="#15101a" stroke-width="7" />
+<circle cx="278" cy="118" r="36" fill="#6fbf4a" stroke="#15101a" stroke-width="8"/>
+<path d="M254 120q24 14 48 0" fill="none" stroke="#15101a" stroke-width="7" />
+<path d="M118 200Q210 236 302 200" fill="none" stroke="#15101a" stroke-width="7" />
+<circle cx="196" cy="168" r="4" fill="#15101a"/><circle cx="224" cy="168" r="4" fill="#15101a"/>
+<circle cx="116" cy="228" r="9" fill="#4a8f33"/>
+<circle cx="300" cy="232" r="8" fill="#4a8f33"/>
+<circle cx="210" cy="120" r="8" fill="#4a8f33"/>
+<circle cx="104" cy="300" r="8" fill="#4a8f33"/>
+<path d="M160 84Q168 22 210 20Q252 22 260 84Q210 98 160 84Z" fill="#8a5a34" stroke="#15101a" stroke-width="7" />
+<path d="M210 20q2-16 16-20" fill="none" stroke="#15101a" stroke-width="9" />
+<path d="M172 62l22 24M196 46l36 44M228 40l24 36M246 60l-22 28M222 44l-34 44M194 38l-22 34" fill="none" stroke="#15101a" stroke-width="3" opacity=".7"/>
+<path d="M128 246Q210 280 292 246L296 268Q210 304 126 268Z" fill="#e0842e" stroke="#15101a" stroke-width="6" />
+<path d="M262 262l34 58-26 8-24-60Z" fill="#e0842e" stroke="#15101a" stroke-width="6" />
+<path d="M150 372Q140 330 160 310M270 372Q280 330 260 310" fill="none" stroke="#15101a" stroke-width="6" />
+<path d="M118 376q14-20 28 0q14-16 26 0Z" fill="#6fbf4a" stroke="#15101a" stroke-width="6" />
+<path d="M248 376q14-16 26 0q14-20 28 0Z" fill="#6fbf4a" stroke="#15101a" stroke-width="6" />
+</g>
+</svg>
